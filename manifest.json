@@ -1,0 +1,14 @@
+{
+    "name": "fetch spoof extension",
+    "description": "An extension that spoofs fetch requests to a specific URL.",
+    "version": "1.0",
+    "manifest_version": 3,
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "permissions": [
+        "scripting",
+        "activeTab",
+        "storage"
+    ]
+}

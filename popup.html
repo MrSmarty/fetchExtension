@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h1>Fetch Spoof Extension</h1>
+
+    <input type="text" id="page" />
+
+    <button id="resetURLButton">
+      <img src="images/target.svg" height="25px" />
+    </button>
+
+    <select id="method">
+      <option value="GET">GET</option>
+      <option value="POST">POST</option>
+      <option value="PUT">PUT</option>
+      <option value="DELETE">DELETE</option>
+    </select>
+
+    <h3>Headers</h3>
+
+    <div id="headersContainer"></div>
+
+    <button id="addHeaderBtn">Add Header</button>
+
+    <details>
+      <summary>Common Headers</summary>
+      <ul id="commonHeaders">
+        <li>Authorization</li>
+        <li>Content-Type</li>
+        <li>Accept</li>
+        <li>User-Agent</li>
+        <li>X-Requested-With</li>
+        <li>Cache-Control</li>
+        <li>Accept-Encoding</li>
+        <li>Accept-Language</li>
+      </ul>
+    </details>
+
+    <div id="jsonContainer">
+      <textarea id="json" rows="10" cols="30"></textarea>
+      <button id="prettifyButton">PRETTIFY</button>
+    </div>
+
+    <button id="fetchButton">FETCH</button>
+
+    <textarea
+      id="data"
+      rows="10"
+      cols="30"
+      placeholder="data"
+      readonly
+    ></textarea>
+    <textarea
+      id="response"
+      rows="10"
+      cols="30"
+      placeholder="response"
+      readonly
+    ></textarea>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

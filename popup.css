@@ -1,0 +1,97 @@
+#page {
+  width: 85%;
+  height: 25px;
+  background-color: #1e1e1e;
+  color: #dddddd;
+  border: 1px solid #444444;
+  border-radius: 5px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+#jsonContainer {
+  position: relative;
+  padding-top: 10px;
+  padding-bottom: 175px;
+}
+
+#resetURLButton {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+#prettifyButton {
+  z-index: 2;
+  position: absolute;
+  right: 5%;
+  top: 120px;
+}
+
+#json {
+  position: absolute;
+  z-index: 1;
+}
+
+#headerKey {
+  width: 30%;
+}
+
+#headerValue {
+  width: 55%;
+}
+
+.header-row {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 5px;
+  width: 95%;
+}
+
+.header-row input {
+  /* flex: 1; */
+}
+
+.header-row button {
+  cursor: pointer;
+}
+
+h1 {
+  text-align: center;
+}
+
+button {
+  border: none;
+  border-radius: 5px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  cursor: pointer;
+  font-family: monospace;
+}
+
+button:hover {
+  background-color: #bbbbbb;
+}
+
+textarea {
+  width: 95%;
+  height: 150px;
+  background-color: #1e1e1e;
+  color: #dddddd;
+  border: 1px solid #444444;
+  border-radius: 5px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  resize: none;
+  overflow-y: scroll;
+}
+
+body {
+  margin: 2.5%;
+  width: 600px;
+  height: 800px;
+  background-color: #272625;
+  color: #dddddd;
+  font-family: monospace;
+  font-weight: bold;
+}
